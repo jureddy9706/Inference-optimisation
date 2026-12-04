@@ -1,0 +1,23 @@
+[
+  {
+    "label": "fp16",
+    "throughput_tok_s": 439.01926870639534,
+    "tpot_p50_ms": 15.674288748178466,
+    "kv_cache_tokens": 42880,
+    "gsm8k": 0.5625
+  },
+  {
+    "label": "awq",
+    "throughput_tok_s": 814.8509821509637,
+    "tpot_p50_ms": 9.006286069117156,
+    "kv_cache_tokens": 113280,
+    "gsm8k": 0.5625
+  },
+  {
+    "label": "gptq",
+    "throughput_tok_s": 826.5573556254292,
+    "tpot_p50_ms": 7.341447203163348,
+    "kv_cache_tokens": 112208,
+    "gsm8k": 0.6875
+  }
+]

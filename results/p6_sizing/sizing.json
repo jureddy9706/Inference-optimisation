@@ -1,0 +1,44 @@
+{
+  "anchor": {
+    "gpu": "RTX 3060 Laptop",
+    "throughput_tok_s": 1113.9,
+    "bw_gb_s": 336
+  },
+  "kv_bytes_per_token": 28672,
+  "context": 2048,
+  "target_qps": 50,
+  "tokens_per_request": 512,
+  "validation": {
+    "anchor_gpu": "RTX 3060 Laptop",
+    "measured_throughput_tok_s": 1113.9,
+    "measured_kv_tokens": 113280,
+    "model_kv_tokens_full_vram": 149796,
+    "note": "model assumes full VRAM; vLLM used gpu_mem_util=0.80 \u2192 measured KV is lower, as expected"
+  },
+  "projections": [
+    {
+      "gpu": "L40S",
+      "proj_throughput_tok_s": 2864,
+      "max_concurrency_at_2k_ctx": 841,
+      "gpus_for_50qps": 9,
+      "usd_per_million_tokens": 0.097,
+      "usd_per_hour": 1.0
+    },
+    {
+      "gpu": "A100-80",
+      "proj_throughput_tok_s": 6760,
+      "max_concurrency_at_2k_ctx": 1426,
+      "gpus_for_50qps": 4,
+      "usd_per_million_tokens": 0.074,
+      "usd_per_hour": 1.8
+    },
+    {
+      "gpu": "H100-80",
+      "proj_throughput_tok_s": 11106,
+      "max_concurrency_at_2k_ctx": 1426,
+      "gpus_for_50qps": 3,
+      "usd_per_million_tokens": 0.075,
+      "usd_per_hour": 3.0
+    }
+  ]
+}

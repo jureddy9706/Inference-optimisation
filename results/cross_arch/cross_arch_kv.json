@@ -1,0 +1,20 @@
+{
+  "DeepSeek-R1-Distill-Qwen-1.5B (transformer)": {
+    "total_layers": 28,
+    "attention_layers": 28,
+    "conv_layers": 0,
+    "num_kv_heads": 2,
+    "head_dim": 128,
+    "kv_bytes_per_token": 28672,
+    "max_concurrency_at_4k_ctx": 36
+  },
+  "LFM2.5-1.2B-Thinking (Liquid hybrid)": {
+    "total_layers": 16,
+    "attention_layers": 6,
+    "conv_layers": 10,
+    "num_kv_heads": 8,
+    "head_dim": 64,
+    "kv_bytes_per_token": 12288,
+    "max_concurrency_at_4k_ctx": 85
+  }
+}

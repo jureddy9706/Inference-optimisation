@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "label": "base-0.5b",
+      "gsm8k": 0.4,
+      "throughput_tok_s": 1038.7994252058031
+    },
+    {
+      "label": "distilled-0.5b",
+      "gsm8k": 0.27,
+      "throughput_tok_s": 987.3360565219484
+    },
+    {
+      "label": "teacher-1.5b",
+      "gsm8k": 0.68,
+      "throughput_tok_s": 466.4878292321874
+    }
+  ],
+  "recovery_frac": -0.46428571428571425,
+  "base": 0.4,
+  "distilled": 0.27,
+  "teacher": 0.68,
+  "student_throughput_x_teacher": 2.11653122472037
+}

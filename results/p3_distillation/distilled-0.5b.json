@@ -1,0 +1,45 @@
+{
+  "stamp": {
+    "gpu": "RTX 3060 Laptop 6GB",
+    "model": "/home/kbhaskar36/projects/agentic-ai-mastery/inference-optimization-mastery/models/distilled-qwen0.5b",
+    "precision": "fp16",
+    "engine": "vllm",
+    "n_runs": 1,
+    "date_note": "2026-06-11"
+  },
+  "summary": {
+    "n_requests": 100,
+    "total_output_tokens": 20440,
+    "wall_time_s": 20.70217112499995,
+    "throughput_tok_s": 987.3360565219484,
+    "throughput_req_s": 4.830411235430276,
+    "e2e_s": {
+      "mean": 10.619518263339996,
+      "p50": 10.58738088607788,
+      "p95": 19.203051483631132,
+      "p99": 20.599876687526706
+    },
+    "ttft_s": {
+      "mean": 9.08301433801651,
+      "p50": 8.864488244056702,
+      "p95": 17.123853778839113,
+      "p99": 17.69964210987091
+    },
+    "tpot_s": {
+      "mean": 0.008335752062468237,
+      "p50": 0.007289338639923148,
+      "p95": 0.009792971910674715,
+      "p99": 0.040829969701312835
+    }
+  },
+  "quality": {
+    "gsm8k_exact_match": 0.27
+  },
+  "extra": {
+    "label": "distilled-0.5b",
+    "n": 100,
+    "max_new_tokens": 512,
+    "concurrency": 8,
+    "kv_cache_tokens": 323472
+  }
+}

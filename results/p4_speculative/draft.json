@@ -1,0 +1,45 @@
+{
+  "stamp": {
+    "gpu": "RTX 3060 Laptop 6GB",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "precision": "fp16",
+    "engine": "vllm",
+    "n_runs": 1,
+    "date_note": "2026-06-11"
+  },
+  "summary": {
+    "n_requests": 20,
+    "total_output_tokens": 6098,
+    "wall_time_s": 368.347028754999,
+    "throughput_tok_s": 16.55504055675715,
+    "throughput_req_s": 0.05429662366925926,
+    "e2e_s": {
+      "mean": 187.8470549941063,
+      "p50": 186.881272315979,
+      "p95": 345.8866228938103,
+      "p99": 366.7625958418846
+    },
+    "ttft_s": {
+      "mean": 169.42330971956252,
+      "p50": 173.32620358467102,
+      "p95": 330.7962926030159,
+      "p99": 341.90730062723156
+    },
+    "tpot_s": {
+      "mean": 0.06424317332862928,
+      "p50": 0.061897150770200096,
+      "p95": 0.07418600892367432,
+      "p99": 0.11839726800787931
+    }
+  },
+  "quality": {
+    "gsm8k_exact_match": 0.5
+  },
+  "extra": {
+    "mode": "draft",
+    "n": 20,
+    "max_new_tokens": 512,
+    "concurrency": 1,
+    "kv_cache_tokens": 24976
+  }
+}
